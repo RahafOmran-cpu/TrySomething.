@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TrySomething - Contact Us</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="header">
+
+        <div class="logo">
+
+            <a href="index.html">
+                <img src="images/logo.png" alt="TrySomething Logo">
+            </a>
+
+        </div>
+
+        <div class="links">
+
+            <a href="index.html">Home</a>
+
+            <a href="explore.html">Explore Activities</a>
+
+            <a href="Find-experience.html">Find Your Experience</a>
+
+            <a href="favorites.html">My Favorites</a>
+
+            <a href="contact.html" class="active">Contact Us</a>
+
+            <a href="explore.html">
+
+                <img src="images/search.webp"
+                     class="contact-search"
+                     alt="Search">
+
+            </a>
+
+        </div>
+
+        <div class="clear"></div>
+
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-title">
+
+            <h1>Get in Touch</h1>
+
+            <p>
+                Have a question or feedback?
+                We would love to hear from you.
+            </p>
+
+        </div>
+
+        <div class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <form onsubmit="sendMessage(); return false;">
+
+                <div class="contact-field">
+
+                    <label for="fullname">Full Name *</label>
+
+                    <input type="text"
+                           id="fullname"
+                           name="fullname"
+                           placeholder="Enter your full name"
+                           required>
+
+                </div>
+
+                <div class="contact-field">
+
+                    <label for="email">Email Address *</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email address"
+                           required>
+
+                </div>
+
+                <div class="contact-field">
+
+                    <label for="subject">Subject *</label>
+
+                    <input type="text"
+                           id="subject"
+                           name="subject"
+                           placeholder="Enter your subject"
+                           required>
+
+                </div>
+
+                <div class="contact-field">
+
+                    <label for="message">Message *</label>
+
+                    <textarea id="message"
+                              name="message"
+                              placeholder="Write your message here..."
+                              required></textarea>
+
+                </div>
+
+                <button type="submit" class="contact-submit">
+
+                    &#10148; Send Message
+
+                </button>
+
+                <p id="contactResult" role="status"></p>
+
+            </form>
+
+        </div>
+
+        <div class="contact-information">
+
+            <h2>Contact Information</h2>
+
+            <div class="contact-info-row">
+
+                <div class="contact-info-icon">
+                    &#9993;
+                </div>
+
+                <div class="contact-info-text">
+
+                    <h4>Email</h4>
+
+                    <p>hello@trysomething.example</p>
+
+                </div>
+
+                <div class="clear"></div>
+
+            </div>
+
+            <div class="contact-info-row">
+
+                <div class="contact-info-icon">
+                    &#9742;
+                </div>
+
+                <div class="contact-info-text">
+
+                    <h4>Phone</h4>
+
+                    <p>+962 7X XXX XXXX</p>
+
+                </div>
+
+                <div class="clear"></div>
+
+            </div>
+
+            <div class="contact-illustration">
+
+                <img src="images/contact.webp"
+                     alt="Contact us illustration">
+
+            </div>
+
+        </div>
+
+        <div class="clear"></div>
+
+    </div>
+
+    <div class="site-footer">
+
+        <div class="site-footer-logo">
+
+            <a href="index.html">
+                <img src="images/logo.png" alt="TrySomething Logo">
+            </a>
+
+        </div>
+
+        <div class="site-footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="explore.html">Explore Activities</a>
+
+            <a href="Find-experience.html">Find Your Experience</a>
+
+            <a href="favorites.html">My Favorites</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </div>
+
+        <div class="site-footer-social">
+
+            <a href="https://www.facebook.com/" target="_blank">
+                <img src="images/facebook.webp" alt="Facebook">
+            </a>
+
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="images/instagram.webp" alt="Instagram">
+            </a>
+
+            <a href="https://www.whatsapp.com/" target="_blank">
+                <img src="images/whatsapp.webp" alt="WhatsApp">
+            </a>
+
+        </div>
+
+        <div class="clear"></div>
+
+        <div class="site-footer-bottom">
+
+            <p>&copy; 2026 TrySomething. All rights reserved.</p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

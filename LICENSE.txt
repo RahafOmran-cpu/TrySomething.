@@ -1,0 +1,10 @@
+TrySomething
+Copyright (c) 2026 RahafOmran-cpu. All rights reserved.
+
+You may view the website and its public source code. Please obtain prior
+written permission from the copyright holder before copying, modifying,
+redistributing, republishing or commercially using the original work.
+
+This notice does not limit rights granted by applicable law or GitHub's
+Terms of Service, including the ability to view and fork public repositories
+on GitHub. Third-party materials remain subject to their respective terms.

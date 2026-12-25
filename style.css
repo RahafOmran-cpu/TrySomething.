@@ -1,0 +1,2203 @@
+/* ==================== General Style ==================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #E8E3CD;
+    color: #213B0D;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+}
+
+h1 {
+    font-size: 42px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+h4 {
+    font-size: 20px;
+}
+
+h5 {
+    font-size: 18px;
+}
+
+h6 {
+    font-size: 16px;
+}
+
+a {
+    text-decoration: none;
+}
+
+button, input, select, textarea {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+}
+
+/* ==================== Header and Links ==================== */
+
+.header {
+    background-color: #213B0D;
+    padding: 20px 5%;
+}
+
+.logo {
+    float: left;
+    width: 25%;
+}
+
+.logo a {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #E8E3CD;
+}
+
+.links {
+    float: left;
+    width: 75%;
+    text-align: right;
+    padding-top: 10px;
+}
+
+.links a {
+    color: #E8E3CD;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 20px;
+}
+
+.links a:hover {
+    color: #D9A05E;
+}
+
+.links a.active {
+    color: #D9A05E;
+}
+
+.clear {
+    clear: left;
+}
+
+/* ==================== Home Page ==================== */
+
+.home-hero {
+    padding: 50px 5%;
+}
+
+.home-hero-text {
+    float: left;
+    width: 50%;
+    padding: 40px 40px 40px 0;
+}
+
+.home-hero-text h1 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.home-hero-text p {
+    margin-bottom: 35px;
+}
+
+.home-hero-image {
+    float: left;
+    width: 50%;
+}
+
+.home-hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.main-button {
+    background-color: #647536;
+    color: #E8E3CD;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.main-button:hover {
+    background-color: #213B0D;
+}
+
+.how-it-works {
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.how-it-works h2 {
+    margin-top: 0;
+    margin-bottom: 35px;
+}
+
+.how-step {
+    float: left;
+    width: 33.33%;
+    padding: 20px;
+}
+
+.step-border {
+    border-right: 1px solid #647536;
+}
+
+.step-icon {
+    width: 90px;
+    height: 90px;
+    background-color: #647536;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    padding: 10px;
+}
+
+.step-icon img {
+    width: 100%;
+    height: auto;
+}
+
+.how-step h3 {
+    margin: 10px 0;
+}
+
+.how-step p {
+    margin: 0;
+}
+
+.featured-activities {
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.featured-activities h2 {
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.featured-card {
+    float: left;
+    width: 23%;
+    margin: 0 1%;
+    padding: 12px 12px 30px;
+    border: 1px solid #647536;
+    border-radius: 12px;
+}
+
+.featured-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 8px;
+}
+
+.featured-card h3 {
+    margin: 15px 0 5px;
+}
+
+.featured-card p {
+    margin: 0 0 30px;
+}
+
+.featured-card .main-button {
+    padding: 10px 20px;
+}
+
+.home-cta {
+    padding: 40px 5% 60px;
+    text-align: center;
+}
+
+.cta-line {
+    float: left;
+    width: 25%;
+    border-top: 1px solid #647536;
+    margin-top: 45px;
+}
+
+.cta-content {
+    float: left;
+    width: 50%;
+    padding: 0 15px;
+}
+
+.cta-content h2 {
+    margin: 0 0 30px;
+}
+
+/* ==================== Find Your Experience Page ==================== */
+
+.find-hero {
+    padding: 40px 5%;
+}
+
+.find-hero-text {
+    float: left;
+    width: 55%;
+    padding: 40px 40px 20px 0;
+}
+
+.find-hero-text h1 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.find-hero-text p {
+    margin: 0;
+}
+
+.find-hero-image {
+    float: left;
+    width: 45%;
+    text-align: center;
+}
+
+.find-hero-image img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+}
+
+.experience-form {
+    width: 90%;
+    margin: 0 auto 50px;
+}
+
+.preference-row {
+    border: 1px solid #647536;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.preference-icon {
+    float: left;
+    width: 70px;
+    height: 70px;
+    background-color: #647536;
+    border-radius: 50%;
+    padding: 5px;
+    margin-top: 20px;
+    text-align: center;
+    line-height: 60px;
+}
+
+.heart-icon {
+    color: #E8E3CD;
+    font-size: 40px;
+    line-height: 60px;
+    vertical-align: middle;
+}
+
+.preference-icon img {
+    width: 60px;
+    height: auto;
+    vertical-align: middle;
+}
+
+.preference-title {
+    float: left;
+    width: 23%;
+    border-left: 1px solid #647536;
+    margin-left: 15px;
+    padding: 15px;
+}
+
+.preference-title h3 {
+    margin: 0 0 10px;
+}
+
+.preference-title p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.preference-options {
+    float: left;
+    width: 68%;
+}
+
+.option-card {
+    float: left;
+    width: 15.66%;
+    margin: 0 0.5%;
+    padding: 15px 5px;
+    border: 1px solid #647536;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+    height: 140px;
+}
+
+.option-card img {
+    width: auto;
+    height: 48px;
+    margin-bottom: 10px;
+}
+
+.option-card:hover {
+    border-color: #C77324;
+}
+
+.budget-card {
+    width: 32.33%;
+}
+
+.location-input {
+    width: 100%;
+    padding: 18px;
+    margin-top: 25px;
+    background-color: #E8E3CD;
+    color: #213B0D;
+    border: 1px solid #647536;
+    border-radius: 8px;
+    font-size: 16px;
+    background-image: url("images/location.webp");
+    background-repeat: no-repeat;
+    background-size: 25px;
+    background-position: 15px center;
+    padding-left: 50px;
+}
+
+.location-input:focus {
+    border-color: #C77324;
+    outline: none;
+}
+
+.experience-card {
+    width: 32.33%;
+    margin-top: 25px;
+}
+
+.recommendation-button {
+    text-align: center;
+    margin-top: 35px;
+    margin-bottom: 50px;
+}
+
+.recommendation-button button {
+    border: none;
+    cursor: pointer;
+}
+
+/* ==================== Explore Activities Page ==================== */
+
+.explore-hero {
+    padding: 40px 5%;
+}
+
+.explore-title {
+    float: left;
+    width: 60%;
+}
+
+.explore-title h1 {
+    margin: 0 0 15px;
+}
+
+.explore-title p {
+    margin: 0;
+}
+
+.explore-search {
+    float: left;
+    width: 40%;
+    padding-top: 25px;
+}
+
+.explore-search input {
+    float: left;
+    width: 85%;
+    height: 50px;
+    padding: 12px 15px;
+    background-color: #E8E3CD;
+    color: #213B0D;
+    border: 1px solid #647536;
+    border-radius: 8px 0 0 8px;
+}
+
+.explore-search button {
+    float: left;
+    width: 15%;
+    height: 50px;
+    background-color: #647536;
+    border: 1px solid #647536;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+}
+
+.explore-search button img {
+    width: 30px;
+    height: auto;
+    vertical-align: middle;
+}
+
+.explore-search button:hover {
+    background-color: #213B0D;
+}
+
+.explore-container {
+    width: 90%;
+    margin: 0 auto 50px;
+}
+
+.filters {
+    float: left;
+    width: 22%;
+    border: 1px solid #647536;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.filters h2 {
+    margin: 0 0 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #647536;
+}
+
+.filter-group {
+    margin-bottom: 25px;
+}
+
+.filter-group label {
+    font-weight: 600;
+}
+
+.filter-group select {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px 8px;
+    background-color: #E8E3CD;
+    color: #213B0D;
+    border: 1px solid #647536;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.filter-group p {
+    font-weight: 600;
+    margin: 0 0 10px;
+}
+
+.filter-group .filter-check {
+    font-weight: 400;
+    line-height: 2;
+}
+
+.filter-button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+.clear-filters {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.clear-filters a {
+    color: #213B0D;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+.recommended {
+    float: left;
+    width: 76%;
+    margin-left: 2%;
+}
+
+.recommended h2 {
+    margin: 0 0 25px;
+}
+
+.activity-card {
+    float: left;
+    width: 31.33%;
+    margin: 0 1% 25px;
+    border: 1px solid #647536;
+    border-radius: 12px;
+}
+
+.activity-photo {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 11px 11px 0 0;
+    text-align: right;
+    padding: 12px;
+}
+
+.hiking-photo {
+    background-image: url("images/wadi-rum.webp");
+}
+
+.cooking-photo {
+    background-image: url("images/cooking-class.webp");
+}
+
+.wine-photo {
+    background-image: url("images/wine-tasting.webp");
+}
+
+.climbing-photo {
+    background-image: url("images/rock-climbing.webp");
+}
+
+.walking-photo {
+    background-image: url("images/city-walking.webp");
+}
+
+.yoga-photo {
+    background-image: url("images/beach-yoga.webp");
+}
+
+.favorite-heart {
+    width: 42px;
+    height: 42px;
+    background-color: #E8E3CD;
+    color: #213B0D;
+    font-size: 28px;
+    font-weight: 600;
+    border-radius: 50%;
+    border: none;
+    padding: 0;
+    text-align: center;
+    line-height: 42px;
+    cursor: pointer;
+}
+
+.favorite-heart:hover {
+    color: #C77324;
+}
+
+.activity-content {
+    padding: 15px;
+}
+
+.activity-content h3 {
+    margin: 0 0 10px;
+    min-height: 36px;
+}
+
+.activity-description {
+    font-size: 14px;
+    min-height: 42px;
+    margin: 0 0 15px;
+}
+
+.activity-info {
+    margin-bottom: 20px;
+}
+
+.activity-location {
+    float: left;
+    width: 65%;
+    font-size: 13px;
+}
+
+.activity-price {
+    float: left;
+    width: 35%;
+    text-align: right;
+    font-size: 14px;
+    font-weight: 700;
+    color: #213B0D;
+}
+
+.activity-button {
+    background-color: #647536;
+    border-radius: 8px;
+    padding: 12px 5px;
+    text-align: center;
+}
+
+.activity-button a {
+    color: #E8E3CD;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.activity-button:hover {
+    background-color: #213B0D;
+}
+
+.view-more {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.view-more button {
+    border: none;
+}
+
+/* ==================== Activity Details Page ==================== */
+
+.details-container {
+    width: 90%;
+    margin: 40px auto 50px;
+}
+
+.details-gallery {
+    float: left;
+    width: 48%;
+}
+
+.details-main-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.details-thumbnails {
+    margin-top: 15px;
+}
+
+.thumbnail {
+    float: left;
+    width: 23%;
+    margin: 0 1%;
+}
+
+.thumbnail img {
+    width: 100%;
+    height: 100px;
+    border-radius: 8px;
+    border: 2px solid #647536;
+}
+
+.thumbnail img:hover {
+    border-color: #C77324;
+}
+
+.details-information {
+    float: left;
+    width: 48%;
+    margin-left: 4%;
+}
+
+.details-information h1 {
+    margin: 0 0 15px;
+}
+
+.details-description {
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.details-facts {
+    padding: 20px 0;
+    border-top: 1px solid #647536;
+    border-bottom: 1px solid #647536;
+}
+
+.detail-fact {
+    float: left;
+    width: 33.33%;
+    text-align: center;
+    border-right: 1px solid #647536;
+    padding: 10px 5px;
+}
+
+.detail-fact img {
+    width: 45px;
+    height: auto;
+}
+
+.last-fact img {
+    background-color: #647536;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.detail-fact h5 {
+    margin: 8px 0;
+}
+
+.detail-fact p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.last-fact {
+    border-right: none;
+}
+
+.available-dates {
+    margin-top: 30px;
+}
+
+.available-dates h3 {
+    margin-bottom: 20px;
+}
+
+.date-option {
+    float: left;
+    width: 23%;
+    margin: 0 1%;
+    padding: 15px 5px;
+    border: 1px solid #647536;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.date-option label {
+    cursor: pointer;
+    line-height: 1.8;
+}
+
+.date-option:hover {
+    border-color: #C77324;
+}
+
+.details-buttons {
+    margin-top: 30px;
+}
+
+.save-favorite {
+    float: left;
+    width: 48%;
+    text-align: center;
+    padding: 15px 5px;
+    border: 1px solid #647536;
+}
+
+.back-button {
+    float: left;
+    width: 48%;
+    margin-left: 4%;
+    padding: 15px 5px;
+    border: 1px solid #647536;
+    border-radius: 8px;
+    color: #213B0D;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.back-button:hover {
+    background-color: #213B0D;
+    color: #E8E3CD;
+}
+
+.about-experience {
+    margin-top: 40px;
+    padding: 30px;
+    border: 1px solid #647536;
+    border-radius: 12px;
+}
+
+.about-experience h2 {
+    margin: 0 0 20px;
+}
+
+.about-experience p {
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.experience-expect {
+    float: left;
+    width: 50%;
+    padding-right: 25px;
+    border-right: 1px solid #647536;
+}
+
+.experience-audience {
+    float: left;
+    width: 50%;
+    padding-left: 25px;
+}
+
+.experience-expect h3,
+.experience-audience h3 {
+    margin: 0 0 15px;
+}
+
+.experience-expect ul,
+.experience-audience ul {
+    padding-left: 25px;
+    margin-bottom: 0;
+}
+
+.experience-expect li,
+.experience-audience li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* ==================== My Favorites Page ==================== */
+
+.favorites-container {
+    width: 90%;
+    margin: 40px auto 50px;
+}
+
+.favorites-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.favorites-title h1 {
+    margin-bottom: 10px;
+}
+
+.favorites-title p {
+    font-size: 16px;
+}
+
+.saved-card {
+    float: left;
+    width: 31.33%;
+    margin: 0 1% 25px;
+    border: 1px solid #647536;
+    border-radius: 12px;
+}
+
+.saved-photo {
+    float: left;
+    width: 38%;
+    height: 275px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 11px 0 0 11px;
+}
+
+.saved-hiking {
+    background-image: url("images/wadi-rum.webp");
+}
+
+.saved-cooking {
+    background-image: url("images/cooking-class.webp");
+}
+
+.saved-wine {
+    background-image: url("images/wine-tasting.webp");
+}
+
+.saved-climbing {
+    background-image: url("images/rock-climbing.webp");
+}
+
+.saved-walking {
+    background-image: url("images/city-walking.webp");
+}
+
+.saved-yoga {
+    background-image: url("images/beach-yoga.webp");
+}
+
+.saved-content {
+    float: left;
+    width: 62%;
+    padding: 10px 15px 15px;
+}
+
+.saved-heart {
+    text-align: right;
+    color: #C77324;
+    font-size: 25px;
+    line-height: 1;
+}
+
+.saved-content h3 {
+    font-size: 20px;
+    margin: 8px 0 10px;
+    min-height: 40px;
+}
+
+.saved-description {
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 50px;
+    margin: 0 0 10px;
+}
+
+.saved-location {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+.saved-price {
+    font-size: 16px;
+    font-weight: 700;
+    color: #C77324;
+    margin: 5px 0 15px;
+}
+
+.saved-button {
+    float: left;
+    width: 100%;
+    padding: 10px 5px;
+    background-color: #647536;
+    color: #E8E3CD;
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.saved-button:hover {
+    background-color: #213B0D;
+}
+
+.favorites-empty {
+    text-align: center;
+    border: 1px solid #647536;
+    border-radius: 12px;
+    padding: 30px 20px 40px;
+    margin-top: 20px;
+}
+
+.empty-heart {
+    color: #647536;
+    font-size: 65px;
+    line-height: 1.2;
+}
+
+.favorites-empty h3 {
+    margin: 15px 0 30px;
+}
+
+.favorites-empty a {
+    padding: 12px 25px;
+}
+.remove-heart {
+    background-color: transparent;
+    color: #C77324;
+    border: none;
+    font-size: 25px;
+    line-height: 1;
+    padding: 0;
+    cursor: pointer;
+}
+
+.remove-heart:hover {
+    color: #213B0D;
+}
+
+#favoriteCount {
+    color: #647536;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.undo-section {
+    clear: left;
+    text-align: center;
+    margin: 15px 0 35px;
+}
+
+.undo-section p {
+    color: #213B0D;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.undo-section button {
+    border: none;
+    cursor: pointer;
+    padding: 12px 35px;
+}
+
+/* ==================== Contact Us Page ==================== */
+
+.contact-search {
+    width: 22px;
+    height: auto;
+    vertical-align: middle;
+}
+
+.contact-container {
+    width: 90%;
+    margin: 40px auto 50px;
+}
+
+.contact-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-title h1 {
+    margin-bottom: 10px;
+}
+
+.contact-title p {
+    font-size: 16px;
+}
+
+.contact-form {
+    float: left;
+    width: 56%;
+    padding: 30px;
+    border: 1px solid #647536;
+    border-radius: 12px;
+}
+
+.contact-form h2 {
+    margin: 0 0 25px;
+}
+
+.contact-field {
+    margin-bottom: 20px;
+}
+
+.contact-field label {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.contact-field input,
+.contact-field textarea {
+    width: 100%;
+    margin-top: 8px;
+    padding: 14px;
+    background-color: #E8E3CD;
+    color: #213B0D;
+    border: 1px solid #647536;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    outline: none;
+}
+
+.contact-field input:focus,
+.contact-field textarea:focus {
+    border-color: #C77324;
+}
+
+.contact-field input::placeholder,
+.contact-field textarea::placeholder {
+    color: #647536;
+    font-size: 14px;
+}
+
+.contact-field textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.contact-submit {
+    background-color: #647536;
+    color: #E8E3CD;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 25px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.contact-submit:hover {
+    background-color: #213B0D;
+}
+
+.contact-information {
+    float: left;
+    width: 40%;
+    margin-left: 4%;
+    padding: 30px;
+    border: 1px solid #647536;
+    border-radius: 12px;
+    min-height: 690px;
+}
+
+.contact-information h2 {
+    margin: 0 0 30px;
+}
+
+.contact-info-row {
+    margin-bottom: 25px;
+}
+
+.contact-info-icon {
+    float: left;
+    width: 55px;
+    height: 55px;
+    background-color: #647536;
+    color: #E8E3CD;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 28px;
+    line-height: 55px;
+}
+
+.contact-info-text {
+    float: left;
+    width: 75%;
+    margin-left: 15px;
+}
+
+.contact-info-text h4 {
+    margin: 0 0 5px;
+}
+
+.contact-info-text p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.contact-illustration {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.contact-illustration img {
+    width: 90%;
+    max-width: 350px;
+    height: auto;
+}
+
+.contact-footer {
+    background-color: #213B0D;
+    padding: 25px 5%;
+}
+
+.footer-logo {
+    float: left;
+}
+
+.footer-logo a {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #E8E3CD;
+    text-decoration: none;
+}
+
+.footer-social {
+    float: left;
+    width: 40%;
+    margin-left: 35%;
+    text-align: right;
+}
+
+.footer-social a {
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.footer-social img {
+    width: 45px;
+    height: auto;
+    vertical-align: middle;
+}
+
+/* ==================== Website Logo ==================== */
+
+.logo img {
+    width: 230px;
+    height: auto;
+    vertical-align: middle;
+}
+
+.footer-logo img {
+    width: 230px;
+    height: auto;
+    vertical-align: middle;
+}
+
+/* ==================== Tablet Responsive ==================== */
+
+@media (max-width: 900px) {
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    h4 {
+        font-size: 19px;
+    }
+
+    h5 {
+        font-size: 17px;
+    }
+
+    h6 {
+        font-size: 16px;
+    }
+
+    .header {
+        padding: 15px 5%;
+        text-align: center;
+    }
+
+    .logo {
+        float: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    .logo img {
+        width: 230px;
+        max-width: 100%;
+    }
+
+    .links {
+        float: none;
+        width: 100%;
+        text-align: center;
+        padding-top: 15px;
+        line-height: 2.5;
+    }
+
+    .links a {
+        margin: 0 8px;
+    }
+
+    .home-hero {
+        padding: 30px 5%;
+    }
+
+    .home-hero-text {
+        float: none;
+        width: 100%;
+        padding: 10px 0 35px;
+        text-align: center;
+    }
+
+    .home-hero-image {
+        float: none;
+        width: 100%;
+    }
+
+    .how-step {
+        padding: 15px 10px;
+    }
+
+    .featured-card {
+        width: 48%;
+        margin: 0 1% 20px;
+    }
+
+    .featured-card h3 {
+        min-height: 33px;
+    }
+
+    .featured-card p {
+        min-height: 48px;
+    }
+
+    .cta-line {
+        width: 15%;
+    }
+
+    .cta-content {
+        width: 70%;
+    }
+
+}
+
+/* ==================== Mobile Responsive ==================== */
+
+@media (max-width: 480px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    h4 {
+        font-size: 18px;
+    }
+
+    h5 {
+        font-size: 16px;
+    }
+
+    h6 {
+        font-size: 15px;
+    }
+
+    .header {
+        padding: 10px 5% 15px;
+    }
+
+    .logo img {
+        width: 220px;
+    }
+
+    .links {
+        padding-top: 5px;
+        line-height: 2.5;
+    }
+
+    .links a {
+        font-size: 13px;
+        margin: 0 5px;
+    }
+
+    .home-hero {
+        padding: 25px 5%;
+    }
+
+    .home-hero-text {
+        padding: 0 0 35px;
+    }
+
+    .home-hero-text h1 {
+        line-height: 1.4;
+        margin-bottom: 15px;
+    }
+
+    .home-hero-text p {
+        margin-bottom: 30px;
+    }
+
+    .home-hero-image img {
+        border-radius: 10px;
+    }
+
+    .main-button {
+        padding: 12px 18px;
+        font-size: 16px;
+    }
+
+    .how-it-works {
+        padding: 30px 5%;
+    }
+
+    .how-step {
+        float: none;
+        width: 100%;
+        padding: 25px 10px;
+    }
+
+    .step-border {
+        border-right: none;
+        border-bottom: 1px solid #647536;
+    }
+
+    .step-icon {
+        width: 75px;
+        height: 75px;
+        margin-bottom: 15px;
+    }
+
+    .featured-activities {
+        padding: 30px 5%;
+    }
+
+    .featured-card {
+        float: none;
+        width: 100%;
+        margin: 0 0 20px;
+    }
+
+    .featured-card h3 {
+        min-height: 0;
+    }
+
+    .featured-card p {
+        min-height: 0;
+    }
+
+    .home-cta {
+        padding: 25px 5% 45px;
+    }
+
+    .cta-line {
+        float: none;
+        width: 0;
+        border: none;
+        margin: 0;
+    }
+
+    .cta-content {
+        float: none;
+        width: 100%;
+        padding: 0;
+    }
+
+}
+
+/* ==================== Tablet Responsive - Remaining Pages ==================== */
+
+@media (max-width: 900px) {
+
+    /* ==================== Find Your Experience ==================== */
+
+    .find-hero {
+        padding: 30px 5%;
+    }
+
+    .find-hero-text {
+        float: none;
+        width: 100%;
+        padding: 10px 0 25px;
+        text-align: center;
+    }
+
+    .find-hero-image {
+        float: none;
+        width: 100%;
+    }
+
+    .find-hero-image img {
+        max-width: 350px;
+    }
+
+    .preference-row {
+        padding: 20px;
+    }
+
+    .preference-icon {
+        float: none;
+        margin: 0 auto 15px;
+    }
+
+    .preference-title {
+        float: none;
+        width: 100%;
+        margin: 0 0 20px;
+        padding: 0;
+        border-left: none;
+        text-align: center;
+    }
+
+    .preference-options {
+        float: none;
+        width: 100%;
+    }
+
+    .option-card {
+        width: 32.33%;
+        margin: 0 0.5% 15px;
+        height: 140px;
+    }
+
+    .budget-card {
+        width: 32.33%;
+    }
+
+    .experience-card {
+        width: 32.33%;
+        margin-top: 0;
+    }
+
+    .location-input {
+        margin-top: 0;
+    }
+
+    /* ==================== Explore Activities ==================== */
+
+    .explore-title {
+        float: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    .explore-search {
+        float: none;
+        width: 100%;
+        padding-top: 25px;
+    }
+
+    .filters {
+        float: none;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .recommended {
+        float: none;
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .recommended h2 {
+        text-align: center;
+    }
+
+    .activity-card {
+        width: 48%;
+        margin: 0 1% 25px;
+    }
+
+    .activity-content h3 {
+        min-height: 66px;
+    }
+
+    .activity-description {
+        min-height: 48px;
+    }
+
+    /* ==================== Activity Details ==================== */
+
+    .details-container {
+        margin: 30px auto 40px;
+    }
+
+    .details-gallery {
+        float: none;
+        width: 100%;
+    }
+
+    .details-information {
+        float: none;
+        width: 100%;
+        margin: 30px 0 0;
+    }
+
+    .details-information h1 {
+        text-align: center;
+    }
+
+    .details-description {
+        text-align: center;
+    }
+
+    .thumbnail img {
+        height: 100px;
+    }
+
+    .about-experience {
+        padding: 25px;
+    }
+
+    /* ==================== My Favorites ==================== */
+
+    .favorites-container {
+        margin: 30px auto 40px;
+    }
+
+    .saved-card {
+        width: 48%;
+        margin: 0 1% 25px;
+    }
+
+    .saved-photo {
+        float: none;
+        width: 100%;
+        height: 200px;
+        border-radius: 11px 11px 0 0;
+    }
+
+    .saved-content {
+        float: none;
+        width: 100%;
+        padding: 15px;
+    }
+
+    .saved-content h3 {
+        min-height: 60px;
+    }
+
+    .saved-description {
+        min-height: 50px;
+    }
+
+    /* ==================== Contact Us ==================== */
+
+    .contact-container {
+        margin: 30px auto 40px;
+    }
+
+    .contact-form {
+        float: none;
+        width: 100%;
+        margin-bottom: 25px;
+        padding: 25px;
+    }
+
+    .contact-information {
+        float: none;
+        width: 100%;
+        margin-left: 0;
+        padding: 25px;
+        min-height: 0;
+    }
+
+    .contact-info-text {
+        width: 70%;
+    }
+
+    .contact-illustration img {
+        max-width: 300px;
+    }
+
+    .footer-logo {
+        float: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer-social {
+        float: none;
+        width: 100%;
+        margin: 15px 0 0;
+        text-align: center;
+    }
+
+    .footer-social a {
+        margin: 0 10px;
+    }
+
+}
+
+/* ==================== Mobile Responsive - Remaining Pages ==================== */
+
+@media (max-width: 480px) {
+
+    /* ==================== Find Your Experience ==================== */
+
+    .find-hero {
+        padding: 25px 5%;
+    }
+
+    .find-hero-text {
+        padding: 0 0 20px;
+    }
+
+    .find-hero-text h1 {
+        line-height: 1.4;
+    }
+
+    .find-hero-image img {
+        max-width: 280px;
+    }
+
+    .experience-form {
+        margin-bottom: 30px;
+    }
+
+    .preference-row {
+        padding: 15px;
+    }
+
+    .preference-title p {
+        font-size: 13px;
+    }
+
+    .option-card {
+        width: 48%;
+        margin: 0 1% 12px;
+        padding: 12px 5px;
+        font-size: 13px;
+        height: 130px;
+    }
+
+    .option-card img {
+        height: 42px;
+    }
+
+    .budget-card {
+        float: none;
+        width: 100%;
+        margin: 0 0 12px;
+    }
+
+    .experience-card {
+        float: none;
+        width: 100%;
+        margin: 0 0 12px;
+    }
+
+    .budget-card,
+    .experience-card {
+        float: left;
+    }
+
+    .location-input {
+        font-size: 15px;
+        padding: 15px 10px 15px 45px;
+        background-size: 22px;
+        background-position: 12px center;
+    }
+
+    .recommendation-button {
+        margin: 25px 0 35px;
+    }
+
+    .recommendation-button button {
+        width: 100%;
+        padding: 14px 8px;
+    }
+
+    /* ==================== Explore Activities ==================== */
+
+    .explore-hero {
+        padding: 25px 5%;
+    }
+
+    .explore-title h1 {
+        line-height: 1.4;
+    }
+
+    .explore-search input {
+        width: 82%;
+        font-size: 15px;
+    }
+
+    .explore-search button {
+        width: 18%;
+    }
+
+    .explore-search button img {
+        width: 25px;
+    }
+
+    .filters {
+        padding: 20px;
+    }
+
+    .filter-group select {
+        font-size: 13px;
+    }
+
+    .activity-card {
+        float: none;
+        width: 100%;
+        margin: 0 0 20px;
+    }
+
+    .activity-photo {
+        height: 210px;
+    }
+
+    .activity-content h3 {
+        min-height: 0;
+    }
+
+    .activity-description {
+        min-height: 0;
+        font-size: 13px;
+    }
+
+    .activity-location {
+        font-size: 13px;
+    }
+
+    .activity-price {
+        font-size: 14px;
+    }
+
+    /* ==================== Activity Details ==================== */
+
+    .details-container {
+        margin: 25px auto 35px;
+    }
+
+    .details-information h1 {
+        line-height: 1.4;
+    }
+
+    .details-description {
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    .details-thumbnails {
+        margin-top: 10px;
+    }
+
+    .thumbnail img {
+        height: 65px;
+        border-radius: 6px;
+    }
+
+    .details-facts {
+        padding: 15px 0;
+    }
+
+    .detail-fact {
+        padding: 8px 3px;
+    }
+
+    .detail-fact img {
+        width: 35px;
+    }
+
+    .detail-fact p {
+        font-size: 13px;
+    }
+
+    .available-dates {
+        margin-top: 20px;
+    }
+
+    .date-option {
+        width: 48%;
+        margin: 0 1% 12px;
+        padding: 12px 5px;
+    }
+
+    .details-buttons {
+        margin-top: 15px;
+    }
+
+    .save-favorite {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    .back-button {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .about-experience {
+        margin-top: 25px;
+        padding: 20px;
+    }
+
+    .experience-expect {
+        float: none;
+        width: 100%;
+        padding: 0 0 20px;
+        border-right: none;
+        border-bottom: 1px solid #647536;
+    }
+
+    .experience-audience {
+        float: none;
+        width: 100%;
+        padding: 20px 0 0;
+    }
+
+    /* ==================== My Favorites ==================== */
+
+    .favorites-container {
+        margin: 25px auto 35px;
+    }
+
+    .favorites-title {
+        margin-bottom: 25px;
+    }
+
+    .favorites-title p {
+        font-size: 15px;
+    }
+
+    .saved-card {
+        float: none;
+        width: 100%;
+        margin: 0 0 20px;
+    }
+
+    .saved-photo {
+        height: 210px;
+    }
+
+    .saved-content {
+        padding: 15px;
+    }
+
+    .saved-content h3 {
+        min-height: 0;
+        font-size: 20px;
+    }
+
+    .saved-description {
+        min-height: 0;
+        font-size: 13px;
+    }
+
+    .favorites-empty {
+        padding: 20px 15px 35px;
+    }
+
+    .empty-heart {
+        font-size: 50px;
+    }
+
+    .favorites-empty a {
+        padding: 12px 18px;
+    }
+
+    /* ==================== Contact Us ==================== */
+
+    .contact-container {
+        margin: 25px auto 35px;
+    }
+
+    .contact-title {
+        margin-bottom: 25px;
+    }
+
+    .contact-title p {
+        font-size: 15px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .contact-field label {
+        font-size: 15px;
+    }
+
+    .contact-field input,
+    .contact-field textarea {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .contact-field input::placeholder,
+    .contact-field textarea::placeholder {
+        font-size: 13px;
+    }
+
+    .contact-field textarea {
+        height: 130px;
+    }
+
+    .contact-submit {
+        width: 100%;
+    }
+
+    .contact-information {
+        padding: 20px;
+    }
+
+    .contact-info-icon {
+        float: none;
+        width: 45px;
+        height: 45px;
+        margin: 0 auto 10px;
+        line-height: 45px;
+        font-size: 23px;
+    }
+
+    .contact-info-text {
+        float: none;
+        width: 100%;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .contact-info-text p {
+        font-size: 13px;
+    }
+
+    .contact-information h2 {
+        text-align: center;
+    }
+
+    .contact-illustration {
+        margin-top: 15px;
+    }
+
+    .contact-illustration img {
+        max-width: 250px;
+    }
+
+    .contact-footer {
+        padding: 20px 5%;
+    }
+
+    .footer-logo img {
+        width: 220px;
+        max-width: 100%;
+    }
+
+    .footer-social img {
+        width: 40px;
+    }
+
+    .contact-search {
+        width: 18px;
+    }
+
+}
+
+/* ==================== Explore Responsive Fix ==================== */
+
+.desktop-clear {
+    clear: left;
+}
+
+@media (max-width: 900px) {
+
+    .desktop-clear {
+        clear: none;
+    }
+
+    .tablet-row {
+        clear: left;
+    }
+
+}
+
+/* ==================== Shared Footer ==================== */
+
+.site-footer {
+    background-color: #213B0D;
+    color: #E8E3CD;
+    padding: 28px 5% 16px;
+    margin-top: 45px;
+}
+
+.site-footer-logo {
+    float: left;
+    width: 22%;
+}
+
+.site-footer-logo img {
+    width: 190px;
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+
+.site-footer-links {
+    float: left;
+    width: 60%;
+    text-align: center;
+    padding-top: 15px;
+    line-height: 2;
+}
+
+.site-footer-links a {
+    color: #E8E3CD;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0 8px;
+}
+
+.site-footer-links a:hover {
+    color: #D9A05E;
+}
+
+.site-footer-social {
+    float: left;
+    width: 18%;
+    text-align: right;
+    padding-top: 10px;
+}
+
+.site-footer-social a {
+    margin-left: 8px;
+    text-decoration: none;
+}
+
+.site-footer-social img {
+    width: 32px;
+    height: 32px;
+    vertical-align: middle;
+}
+
+.site-footer-bottom {
+    clear: left;
+    border-top: 1px solid #647536;
+    margin-top: 22px;
+    padding-top: 13px;
+    text-align: center;
+}
+
+.site-footer-bottom p {
+    margin: 0;
+    color: #E8E3CD;
+    font-size: 13px;
+}
+
+/* ==================== Footer Tablet ==================== */
+
+@media (max-width: 900px) {
+
+    .site-footer-logo {
+        float: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    .site-footer-links {
+        float: none;
+        width: 100%;
+        text-align: center;
+        padding-top: 20px;
+    }
+
+    .site-footer-social {
+        float: none;
+        width: 100%;
+        text-align: center;
+        padding-top: 20px;
+    }
+
+    .site-footer-social a {
+        margin: 0 8px;
+    }
+
+}
+
+/* ==================== Footer Mobile ==================== */
+
+@media (max-width: 480px) {
+
+    .site-footer {
+        padding: 24px 5% 14px;
+    }
+
+    .site-footer-logo img {
+        width: 165px;
+    }
+
+    .site-footer-links a {
+        float: left;
+        clear: left;
+        width: 100%;
+        margin: 5px 0;
+        font-size: 14px;
+    }
+
+    .site-footer-social {
+        clear: left;
+        padding-top: 20px;
+    }
+
+    .site-footer-social img {
+        width: 29px;
+        height: 29px;
+    }
+
+    .site-footer-bottom p {
+        font-size: 12px;
+    }
+
+}

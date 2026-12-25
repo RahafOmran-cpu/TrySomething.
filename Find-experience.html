@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TrySomething - Find Your Experience</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="header">
+
+        <div class="logo">
+
+            <a href="index.html">
+                <img src="images/logo.png" alt="TrySomething Logo">
+            </a>
+
+        </div>
+
+        <div class="links">
+
+            <a href="index.html">Home</a>
+
+            <a href="explore.html">Explore Activities</a>
+
+            <a href="Find-experience.html" class="active">
+                Find Your Experience
+            </a>
+
+            <a href="favorites.html">My Favorites</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </div>
+
+        <div class="clear"></div>
+
+    </div>
+
+    <div class="find-hero">
+
+        <div class="find-hero-text">
+
+            <h1>Let's Find Your Next Experience!</h1>
+
+            <p>
+                Tell us what you enjoy, and we will help you
+                discover activities that match your preferences.
+            </p>
+
+        </div>
+
+        <div class="find-hero-image">
+
+            <img src="images/hero.webp"
+                 alt="Discover your next experience">
+
+        </div>
+
+        <div class="clear"></div>
+
+    </div>
+
+    <form class="experience-form" autocomplete="off">
+
+        <div class="preference-row">
+
+            <div class="preference-icon">
+
+                <span class="heart-icon">&#9829;</span>
+
+            </div>
+
+            <div class="preference-title">
+
+                <h3>What Are Your Interests?</h3>
+
+                <p>Select all that apply:</p>
+
+            </div>
+
+            <div class="preference-options">
+
+                <label class="option-card">
+
+                    <img src="images/sports.webp" alt="Sports">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="interests"
+                           value="sports"
+                           onclick="sports = changeChoice(sports)">
+
+                    Sports
+
+                </label>
+
+                <label class="option-card">
+
+                    <img src="images/art.webp" alt="Arts and Crafts">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="interests"
+                           value="arts"
+                           onclick="arts = changeChoice(arts)">
+
+                    Arts &amp; Crafts
+
+                </label>
+
+                <label class="option-card">
+
+                    <img src="images/adventures.webp" alt="Adventure">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="interests"
+                           value="adventure"
+                           onclick="adventure = changeChoice(adventure)">
+
+                    Adventure
+
+                </label>
+
+                <label class="option-card">
+
+                    <img src="images/nature.webp" alt="Nature">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="interests"
+                           value="nature"
+                           onclick="nature = changeChoice(nature)">
+
+                    Nature
+
+                </label>
+
+                <label class="option-card">
+
+                    <img src="images/food.webp" alt="Food">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="interests"
+                           value="food"
+                           onclick="food = changeChoice(food)">
+
+                    Food
+
+                </label>
+
+                <label class="option-card">
+
+                    <img src="images/learning.webp" alt="Learning">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="interests"
+                           value="learning"
+                           onclick="learning = changeChoice(learning)">
+
+                    Learning
+
+                </label>
+
+                <div class="clear"></div>
+
+            </div>
+
+            <div class="clear"></div>
+
+        </div>
+
+        <div class="preference-row">
+
+            <div class="preference-icon">
+
+                <img src="images/bicycle.webp" alt="Hobbies">
+
+            </div>
+
+            <div class="preference-title">
+
+                <h3>What Do You Enjoy Doing?</h3>
+
+                <p>Select your hobbies:</p>
+
+            </div>
+
+            <div class="preference-options">
+
+                <label class="option-card">
+
+                    <img src="images/horse.webp" alt="Horse Riding">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="hobbies"
+                           value="horse-riding"
+                           onclick="horse = changeChoice(horse)">
+
+                    Horse Riding
+
+                </label>
+
+                <label class="option-card">
+
+                    <img src="images/painting.webp" alt="Painting">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="hobbies"
+                           value="painting"
+                           onclick="painting = changeChoice(painting)">
+
+                    Painting
+
+                </label>
+
+                <label class="option-card">
+
+                    <img src="images/cooking.webp" alt="Cooking">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="hobbies"
+                           value="cooking"
+                           onclick="cooking = changeChoice(cooking)">
+
+                    Cooking
+
+                </label>
+
+                <label class="option-card">
+
+                    <img src="images/reading.webp" alt="Reading">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="hobbies"
+                           value="reading"
+                           onclick="reading = changeChoice(reading)">
+
+                    Reading
+
+                </label>
+
+                <label class="option-card">
+
+                    <img src="images/hiking.webp" alt="Hiking">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="hobbies"
+                           value="hiking"
+                           onclick="hiking = changeChoice(hiking)">
+
+                    Hiking
+
+                </label>
+
+                <label class="option-card">
+
+                    <img src="images/photography.webp" alt="Photography">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="hobbies"
+                           value="photography"
+                           onclick="photography = changeChoice(photography)">
+
+                    Photography
+
+                </label>
+
+                <div class="clear"></div>
+
+            </div>
+
+            <div class="clear"></div>
+
+        </div>
+
+        <div class="preference-row">
+
+            <div class="preference-icon">
+
+                <img src="images/coins.webp" alt="Budget">
+
+            </div>
+
+            <div class="preference-title">
+
+                <h3>What's Your Budget?</h3>
+
+                <p>Choose a budget range:</p>
+
+            </div>
+
+            <div class="preference-options">
+
+                <label class="option-card budget-card">
+
+                    <img src="images/low.webp" alt="Low Budget">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="budget"
+                           value="low"
+                           onclick="low = changeChoice(low)">
+
+                    Low Budget
+
+                </label>
+
+                <label class="option-card budget-card">
+
+                    <img src="images/medium.webp" alt="Medium Budget">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="budget"
+                           value="medium"
+                           onclick="medium = changeChoice(medium)">
+
+                    Medium Budget
+
+                </label>
+
+                <label class="option-card budget-card">
+
+                    <img src="images/high.webp" alt="High Budget">
+
+                    <br>
+
+                    <input type="checkbox"
+                           name="budget"
+                           value="high"
+                           onclick="high = changeChoice(high)">
+
+                    High Budget
+
+                </label>
+
+                <div class="clear"></div>
+
+            </div>
+
+            <div class="clear"></div>
+
+        </div>
+
+        <div class="preference-row">
+
+            <div class="preference-icon">
+
+                <img src="images/location.webp" alt="Location">
+
+            </div>
+
+            <div class="preference-title">
+
+                <h3>Where Would You Like to Explore?</h3>
+
+                <p>Choose your preferred city:</p>
+
+            </div>
+
+            <div class="preference-options">
+
+                <select class="location-input"
+                        id="preferredLocation"
+                        name="location"
+                        aria-label="Preferred location">
+
+                    <option value="">Any Location</option>
+
+                    <option value="Amman">Amman</option>
+
+                    <option value="Wadi Rum">Wadi Rum</option>
+
+                    <option value="Salt">Salt</option>
+
+                    <option value="Mafraq">Mafraq</option>
+
+                    <option value="Jerash">Jerash</option>
+
+                    <option value="Aqaba">Aqaba</option>
+
+                </select>
+
+            </div>
+
+            <div class="clear"></div>
+
+        </div>
+
+        <div class="preference-row">
+
+            <div class="preference-icon">
+
+                <img src="images/star.webp" alt="Experience Type">
+
+            </div>
+
+            <div class="preference-title">
+
+                <h3>What Type of Experience Do You Prefer?</h3>
+
+                <p>Choose one:</p>
+
+            </div>
+
+            <div class="preference-options">
+
+                <label class="option-card experience-card">
+
+                    <img src="images/indoor.webp" alt="Indoor Activities">
+
+                    <br>
+
+                    <input type="radio"
+                           name="experience"
+                           value="indoor"
+                           onclick="chooseType('indoor')">
+
+                    Indoor Activities
+
+                </label>
+
+                <label class="option-card experience-card">
+
+                    <img src="images/outdoor.webp" alt="Outdoor Activities">
+
+                    <br>
+
+                    <input type="radio"
+                           name="experience"
+                           value="outdoor"
+                           onclick="chooseType('outdoor')">
+
+                    Outdoor Activities
+
+                </label>
+
+                <label class="option-card experience-card">
+
+                    <img src="images/both.webp" alt="Both">
+
+                    <br>
+
+                    <input type="radio"
+                           name="experience"
+                           value="both"
+                           onclick="chooseType('both')"
+                           checked>
+
+                    Both
+
+                </label>
+
+                <div class="clear"></div>
+
+            </div>
+
+            <div class="clear"></div>
+
+        </div>
+
+        <div class="recommendation-button">
+
+            <button type="button"
+                    class="main-button"
+                    onclick="showRecommendations()">
+
+                Show My Recommendations &rarr;
+
+            </button>
+
+        </div>
+
+        <div id="recommendationResults"
+             style="display: none;">
+
+            <h2 id="recommendationTitle"></h2>
+
+            <div id="recommendedActivities"></div>
+
+            <div class="clear"></div>
+
+            <div class="favorites-empty"
+                 id="noRecommendations"
+                 style="display: none;">
+
+                <h3>No matching activities found.</h3>
+
+                <p>Try changing your preferences.</p>
+
+                <br>
+
+                <a href="explore.html" class="main-button">
+                    Explore All Activities
+                </a>
+
+            </div>
+
+        </div>
+
+    </form>
+
+    <div class="site-footer">
+
+        <div class="site-footer-logo">
+
+            <a href="index.html">
+
+                <img src="images/logo.png"
+                     alt="TrySomething Logo">
+
+            </a>
+
+        </div>
+
+        <div class="site-footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="explore.html">Explore Activities</a>
+
+            <a href="Find-experience.html">Find Your Experience</a>
+
+            <a href="favorites.html">My Favorites</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </div>
+
+        <div class="site-footer-social">
+
+            <a href="https://www.facebook.com/" target="_blank">
+                <img src="images/facebook.webp" alt="Facebook">
+            </a>
+
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="images/instagram.webp" alt="Instagram">
+            </a>
+
+            <a href="https://www.whatsapp.com/" target="_blank">
+                <img src="images/whatsapp.webp" alt="WhatsApp">
+            </a>
+
+        </div>
+
+        <div class="clear"></div>
+
+        <div class="site-footer-bottom">
+
+            <p>&copy; 2026 TrySomething. All rights reserved.</p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

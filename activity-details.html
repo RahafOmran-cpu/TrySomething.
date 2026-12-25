@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrySomething - Activity Details</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+
+     <div class="logo">
+    <a href="index.html">
+        <img src="images/logo.png" alt="TrySomething Logo">
+    </a>
+</div>
+
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="explore.html" class="active">Explore Activities</a>
+            <a href="Find-experience.html">Find Your Experience</a>
+            <a href="favorites.html">My Favorites</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="clear"></div>
+
+    </div>
+
+    <div class="details-container">
+
+       <div class="details-gallery">
+
+    <div class="details-main-image" id="mainPhoto">
+        <img id="mainImage" src="images/wadi-rum.webp"
+             alt="Hiking in Wadi Rum">
+    </div>
+
+    <div class="details-thumbnails" id="gallery">
+
+        <div class="thumbnail">
+            <a href="#mainImage" onclick="changeImage('images/hiking-1.webp')">
+                <img src="images/hiking-1.webp" alt="Wadi Rum mountains">
+            </a>
+        </div>
+
+        <div class="thumbnail">
+            <a href="#mainImage" onclick="changeImage('images/hiking-2.webp')">
+                <img src="images/hiking-2.webp" alt="Desert hiking">
+            </a>
+        </div>
+
+        <div class="thumbnail">
+            <a href="#mainImage" onclick="changeImage('images/hiking-3.webp')">
+                <img src="images/hiking-3.webp" alt="Rocky canyon">
+            </a>
+        </div>
+
+        <div class="thumbnail">
+            <a href="#mainImage" onclick="changeImage('images/hiking-4.webp')">
+                <img src="images/hiking-4.webp" alt="Hiking trail">
+            </a>
+        </div>
+
+        <div class="clear"></div>
+
+    </div>
+
+</div>
+        <div class="details-information">
+
+            <h1 id="activityName">Hiking Adventure</h1>
+
+            <p class="details-description" id="activityDescription">
+                Explore scenic trails and enjoy nature.
+            </p>
+
+            <div class="details-facts">
+
+                <div class="detail-fact">
+                    <img id="categoryImage" src="images/outdoor.webp" alt="Category">
+                    <h5>Category</h5>
+                    <p id="activityType">Outdoor</p>
+                </div>
+
+                <div class="detail-fact">
+                    <img src="images/location.webp" alt="Location">
+                    <h5>Location</h5>
+                    <p id="activityLocation">Wadi Rum, Jordan</p>
+                </div>
+
+                <div class="detail-fact last-fact">
+                    <img src="images/coins.webp" alt="Price">
+                    <h5>Price</h5>
+                    <p id="activityPrice">JOD 25</p>
+                </div>
+
+                <div class="clear"></div>
+
+            </div>
+
+           <div class="available-dates">
+
+    <h3>Available Dates</h3>
+
+    <div class="date-option" id="date1">
+        <label>
+            <input type="radio" name="date" value="dec-19"
+                   onclick="selectDate('date1')">
+            <br>
+            Sat
+            <br>
+            <strong>Dec 19</strong>
+        </label>
+    </div>
+
+    <div class="date-option" id="date2">
+        <label>
+            <input type="radio" name="date" value="dec-20"
+                   onclick="selectDate('date2')">
+            <br>
+            Sun
+            <br>
+            <strong>Dec 20</strong>
+        </label>
+    </div>
+
+    <div class="date-option" id="date3">
+        <label>
+            <input type="radio" name="date" value="dec-26"
+                   onclick="selectDate('date3')">
+            <br>
+            Sat
+            <br>
+            <strong>Dec 26</strong>
+        </label>
+    </div>
+
+    <div class="date-option" id="date4">
+        <label>
+            <input type="radio" name="date" value="dec-27"
+                   onclick="selectDate('date4')">
+            <br>
+            Sun
+            <br>
+            <strong>Dec 27</strong>
+        </label>
+    </div>
+
+    <div class="clear"></div>
+
+</div>
+
+            <div class="details-buttons">
+
+              <button type="button" class="main-button save-favorite"
+        id="favoriteButton" onclick="changeFavorite()">
+    &#9825; Save to Favorites
+</button>
+
+                <a href="explore.html" class="back-button">
+                    &larr; Back to Explore
+                </a>
+
+                <div class="clear"></div>
+
+            </div>
+
+        </div>
+
+        <div class="clear"></div>
+
+        <div class="about-experience">
+
+            <h2>About This Experience</h2>
+
+            <p id="activityAbout">
+                Discover the breathtaking landscapes of Wadi Rum on a guided
+                hiking adventure. Walk through scenic desert trails, explore
+                unique sandstone formations, and enjoy stunning mountain views
+                while connecting with nature.
+            </p>
+
+            <div class="experience-expect">
+
+                <h3>What to Expect</h3>
+
+                <ul id="activityExpect">
+                    <li>Guided hike through scenic trails.</li>
+                    <li>Stunning mountain views.</li>
+                    <li>Refreshing outdoor experience.</li>
+                </ul>
+
+            </div>
+
+            <div class="experience-audience">
+
+                <h3>Who It's For</h3>
+
+                <ul id="activityAudience">
+                    <li>Nature enthusiasts.</li>
+                    <li>Outdoor adventurers.</li>
+                    <li>All skill levels welcome.</li>
+                </ul>
+
+            </div>
+
+            <div class="clear"></div>
+
+        </div>
+
+    </div>
+
+   <div class="site-footer">
+
+    <div class="site-footer-logo">
+        <a href="index.html">
+            <img src="images/logo.png" alt="TrySomething Logo">
+        </a>
+    </div>
+
+    <div class="site-footer-links">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore Activities</a>
+        <a href="Find-experience.html">Find Your Experience</a>
+        <a href="favorites.html">My Favorites</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="site-footer-social">
+
+        <a href="https://www.facebook.com/" target="_blank">
+            <img src="images/facebook.webp" alt="Facebook">
+        </a>
+
+        <a href="https://www.instagram.com/" target="_blank">
+            <img src="images/instagram.webp" alt="Instagram">
+        </a>
+
+        <a href="https://www.whatsapp.com/" target="_blank">
+            <img src="images/whatsapp.webp" alt="WhatsApp">
+        </a>
+
+    </div>
+
+    <div class="clear"></div>
+
+    <div class="site-footer-bottom">
+        <p>&copy; 2026 TrySomething. All rights reserved.</p>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

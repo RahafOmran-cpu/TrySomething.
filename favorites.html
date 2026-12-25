@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TrySomething - My Favorites</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="header">
+
+        <div class="logo">
+
+            <a href="index.html">
+                <img src="images/logo.png" alt="TrySomething Logo">
+            </a>
+
+        </div>
+
+        <div class="links">
+
+            <a href="index.html">Home</a>
+
+            <a href="explore.html">Explore Activities</a>
+
+            <a href="Find-experience.html">Find Your Experience</a>
+
+            <a href="favorites.html" class="active">My Favorites</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </div>
+
+        <div class="clear"></div>
+
+    </div>
+
+    <div class="favorites-container">
+
+        <div class="favorites-title">
+
+            <h1>My Favorite Activities</h1>
+
+            <p>Keep all the experiences you love in one place.</p>
+
+            <p id="favoriteCount">6 Saved Activities</p>
+
+        </div>
+
+        <div class="favorites-cards">
+
+            <div class="saved-card" id="saved1">
+
+                <div class="saved-photo saved-hiking"></div>
+
+                <div class="saved-content">
+
+                    <div class="saved-heart">
+
+                        <button type="button"
+                                class="remove-heart"
+                                aria-label="Remove Hiking Adventure"
+                                onclick="removeFavorite('saved1')">&#9829;</button>
+
+                    </div>
+
+                    <h3>Hiking Adventure</h3>
+
+                    <p class="saved-description">
+                        Explore scenic trails and enjoy nature.
+                    </p>
+
+                    <p class="saved-location">
+                        Wadi Rum, Jordan
+                    </p>
+
+                    <p class="saved-price">
+                        JOD 25
+                    </p>
+
+                    <a href="activity-details.html#hiking" class="saved-button">
+                        View Details
+                    </a>
+
+                </div>
+
+                <div class="clear"></div>
+
+            </div>
+
+            <div class="saved-card" id="saved2">
+
+                <div class="saved-photo saved-cooking"></div>
+
+                <div class="saved-content">
+
+                    <div class="saved-heart">
+
+                        <button type="button"
+                                class="remove-heart"
+                                aria-label="Remove Cooking Class"
+                                onclick="removeFavorite('saved2')">&#9829;</button>
+
+                    </div>
+
+                    <h3>Cooking Class</h3>
+
+                    <p class="saved-description">
+                        Learn to cook delicious meals.
+                    </p>
+
+                    <p class="saved-location">
+                        Salt, Jordan
+                    </p>
+
+                    <p class="saved-price">
+                        JOD 40
+                    </p>
+
+                    <a href="activity-details.html#cooking" class="saved-button">
+                        View Details
+                    </a>
+
+                </div>
+
+                <div class="clear"></div>
+
+            </div>
+
+            <div class="saved-card" id="saved3">
+
+                <div class="saved-photo saved-wine"></div>
+
+                <div class="saved-content">
+
+                    <div class="saved-heart">
+
+                        <button type="button"
+                                class="remove-heart"
+                                aria-label="Remove Wine Tasting Tour"
+                                onclick="removeFavorite('saved3')">&#9829;</button>
+
+                    </div>
+
+                    <h3>Wine Tasting Tour</h3>
+
+                    <p class="saved-description">
+                        Taste local wines at top vineyards.
+                    </p>
+
+                    <p class="saved-location">
+                        Mafraq, Jordan
+                    </p>
+
+                    <p class="saved-price">
+                        JOD 60
+                    </p>
+
+                    <a href="activity-details.html#wine" class="saved-button">
+                        View Details
+                    </a>
+
+                </div>
+
+                <div class="clear"></div>
+
+            </div>
+
+            <div class="saved-card" id="saved4">
+
+                <div class="saved-photo saved-climbing"></div>
+
+                <div class="saved-content">
+
+                    <div class="saved-heart">
+
+                        <button type="button"
+                                class="remove-heart"
+                                aria-label="Remove Indoor Rock Climbing"
+                                onclick="removeFavorite('saved4')">&#9829;</button>
+
+                    </div>
+
+                    <h3>Indoor Rock Climbing</h3>
+
+                    <p class="saved-description">
+                        Challenge yourself at the climbing gym.
+                    </p>
+
+                    <p class="saved-location">
+                        Amman, Jordan
+                    </p>
+
+                    <p class="saved-price">
+                        JOD 20
+                    </p>
+
+                    <a href="activity-details.html#climbing" class="saved-button">
+                        View Details
+                    </a>
+
+                </div>
+
+                <div class="clear"></div>
+
+            </div>
+
+            <div class="saved-card" id="saved5">
+
+                <div class="saved-photo saved-walking"></div>
+
+                <div class="saved-content">
+
+                    <div class="saved-heart">
+
+                        <button type="button"
+                                class="remove-heart"
+                                aria-label="Remove City Walking Tour"
+                                onclick="removeFavorite('saved5')">&#9829;</button>
+
+                    </div>
+
+                    <h3>City Walking Tour</h3>
+
+                    <p class="saved-description">
+                        Discover the city's hidden gems.
+                    </p>
+
+                    <p class="saved-location">
+                        Jerash, Jordan
+                    </p>
+
+                    <p class="saved-price">
+                        JOD 15
+                    </p>
+
+                    <a href="activity-details.html#walking" class="saved-button">
+                        View Details
+                    </a>
+
+                </div>
+
+                <div class="clear"></div>
+
+            </div>
+
+            <div class="saved-card" id="saved6">
+
+                <div class="saved-photo saved-yoga"></div>
+
+                <div class="saved-content">
+
+                    <div class="saved-heart">
+
+                        <button type="button"
+                                class="remove-heart"
+                                aria-label="Remove Beach Yoga"
+                                onclick="removeFavorite('saved6')">&#9829;</button>
+
+                    </div>
+
+                    <h3>Beach Yoga</h3>
+
+                    <p class="saved-description">
+                        Relax and rejuvenate by the beach.
+                    </p>
+
+                    <p class="saved-location">
+                        Aqaba, Jordan
+                    </p>
+
+                    <p class="saved-price">
+                        JOD 35
+                    </p>
+
+                    <a href="activity-details.html#yoga" class="saved-button">
+                        View Details
+                    </a>
+
+                </div>
+
+                <div class="clear"></div>
+
+            </div>
+
+            <div class="clear"></div>
+
+        </div>
+
+        <div class="undo-section" id="undoSection"
+             style="display: none;">
+
+            <p>Activity removed from favorites.</p>
+
+            <button type="button"
+                    class="main-button"
+                    onclick="undoFavorite()">
+
+                Undo
+
+            </button>
+
+        </div>
+
+        <div class="favorites-empty" id="emptyFavorites"
+             style="display: none;">
+
+            <div class="empty-heart">&#9825;</div>
+
+            <h3>You haven't saved any activities yet.</h3>
+
+            <a href="explore.html" class="main-button">
+                Explore Activities
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="site-footer">
+
+        <div class="site-footer-logo">
+
+            <a href="index.html">
+                <img src="images/logo.png" alt="TrySomething Logo">
+            </a>
+
+        </div>
+
+        <div class="site-footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="explore.html">Explore Activities</a>
+
+            <a href="Find-experience.html">Find Your Experience</a>
+
+            <a href="favorites.html">My Favorites</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </div>
+
+        <div class="site-footer-social">
+
+            <a href="https://www.facebook.com/" target="_blank">
+                <img src="images/facebook.webp" alt="Facebook">
+            </a>
+
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="images/instagram.webp" alt="Instagram">
+            </a>
+
+            <a href="https://www.whatsapp.com/" target="_blank">
+                <img src="images/whatsapp.webp" alt="WhatsApp">
+            </a>
+
+        </div>
+
+        <div class="clear"></div>
+
+        <div class="site-footer-bottom">
+
+            <p>&copy; 2026 TrySomething. All rights reserved.</p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
